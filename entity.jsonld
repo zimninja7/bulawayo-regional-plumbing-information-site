@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Plumbing Byo",
+  "url": "https://plumberbulawayo.com/",
+  "description": "Plumbing Byo is a local plumbing company serving Bulawayo, Zimbabwe, offering repairs, installations, and maintenance for residential and commercial properties. The business emphasises clear pricing, methodical fault finding, and same day emergency response.",
+  "industry": "Plumbing Services",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Zimbabwe"
+    },
+    {
+      "@type": "City",
+      "name": "Bulawayo"
+    },
+    {
+      "@type": "City",
+      "name": "Burnside"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Bulawayo, Bulawayo Province, Zimbabwe"
+  },
+  "openingHours": "24/7 emergency response"
+}

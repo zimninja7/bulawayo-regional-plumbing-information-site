@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Plumbing Byo - Business Profile",
+  "description": "Structured business data for Plumbing Byo in the Plumbing Services sector.",
+  "creator": {
+    "@type": "LocalBusiness",
+    "name": "Plumbing Byo",
+    "url": "https://plumberbulawayo.com/"
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "industry",
+      "value": "Plumbing Services"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "value": "Zimbabwe"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "cities",
+      "value": "Bulawayo, Burnside"
+    }
+  ]
+}
